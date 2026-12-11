@@ -1,0 +1,41 @@
+# 所有隐藏文件 / 文件夹（. 开头）都不提交；仅保留 .gitignore 本身
+.*
+!.gitignore
+
+# Python
+__pycache__/
+worktimer/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# 运行时生成
+*.log
+*.log.old
+*.tmp
+worklog.log
+app.log
+config.json
+config.json.tmp
+
+# 构建产物
+build/
+dist/
+installer_output/
+*.spec
+*.exe
+*.msi
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+.workbuddy
+Thumbs.db
+ehthumbs.db
+desktop.ini
